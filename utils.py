@@ -1,0 +1,2 @@
+def chemin(nom):
+    data = 
