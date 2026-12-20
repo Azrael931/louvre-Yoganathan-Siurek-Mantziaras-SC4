@@ -1,4 +1,4 @@
-from personnages import VISITEURS, CODES
+from personnages import CODES, VISITEURS
 from utils import charger_fichier, trier
 
 
